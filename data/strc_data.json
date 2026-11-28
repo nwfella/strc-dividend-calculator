@@ -4,7 +4,7 @@
     "name": "Strategy Inc - Variable Rate Se",
     "par": 100.0,
     "currency": "USD",
-    "as_of": "2026-11-27T20:29:06Z",
+    "as_of": "2026-11-28T17:01:03Z",
     "source": "yahoo v8 chart API",
     "last_close": 98.9,
     "last_close_date": "2026-11-27",
@@ -2803,6 +2803,10 @@
     {
       "date": "2026-11-25",
       "amount": 0.06
+    },
+    {
+      "date": "2026-11-27",
+      "amount": 0.1
     }
   ]
 }
