@@ -4,10 +4,10 @@
     "name": "Strategy Inc - Variable Rate Se",
     "par": 100.0,
     "currency": "USD",
-    "as_of": "2026-12-25T17:00:51Z",
+    "as_of": "2026-12-28T17:27:04Z",
     "source": "yahoo v8 chart API",
-    "last_close": 98.76,
-    "last_close_date": "2026-12-24",
+    "last_close": 99.18,
+    "last_close_date": "2026-12-28",
     "fifty_two_week": {
       "high": 100.42,
       "low": 71.25
@@ -2805,6 +2805,14 @@
       "low": 98.7,
       "close": 98.76,
       "volume": 1756269
+    },
+    {
+      "date": "2026-12-28",
+      "open": 98.31,
+      "high": 99.21,
+      "low": 98.24,
+      "close": 99.18,
+      "volume": 572460
     }
   ],
   "dividends": [
